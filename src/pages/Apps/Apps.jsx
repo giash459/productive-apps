@@ -30,6 +30,7 @@ const Apps = () => {
                             type="search"
                             placeholder='search Apps'
                             onChange={(e) => setSearchTerm(e.target.value)}
+                            className='outline-none bg-transparent'
                         />
                     </div>
                 </div>
@@ -43,7 +44,7 @@ const Apps = () => {
                             </div>
                         ) : (
                             <div className='text-center my-20'>
-                                <h3 className='text-3xl font-semibold text-gray-600 mb-4'>
+                                <h3 className='text-4xl font-bold text-gray-600 mb-4'>
                                     No Apps Found
                                 </h3>
                                 <button

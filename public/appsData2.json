@@ -6,9 +6,9 @@
         "id": 1,
         "description": "Smart Notes is a cutting-edge application designed to streamline your note-taking process. With advanced organizational tools, customizable tags, and powerful search functionality, it helps you capture ideas, track tasks, and organize your thoughts efficiently. Perfect for students, professionals, and creatives.",
         "size": 45,
-        "reviews": 1500,
+        "reviews": 11,
         "ratingAvg": 4.5,
-        "downloads": 50000,
+        "downloads": 1,
         "ratings": [
             {
                 "name": "1 star",
@@ -39,9 +39,9 @@
         "id": 2,
         "description": "FitLife Tracker is a comprehensive health and fitness app that allows you to monitor your workouts, track calorie intake, and analyze your progress over time. It offers personalized workout plans, nutrition suggestions, and progress charts to keep you motivated and help you achieve your fitness goals effectively.",
         "size": 60,
-        "reviews": 2000,
+        "reviews": 12,
         "ratingAvg": 4.2,
-        "downloads": 120000,
+        "downloads": 2,
         "ratings": [
             {
                 "name": "1 star",
@@ -72,9 +72,9 @@
         "id": 3,
         "description": "Photo Magic is a powerful photo editing application with intuitive tools and creative effects designed for both beginners and professionals. From basic adjustments to advanced filters, overlays, and AI-driven enhancements, Photo Magic empowers users to transform ordinary pictures into stunning works of art.",
         "size": 80,
-        "reviews": 3200,
+        "reviews": 13,
         "ratingAvg": 4.7,
-        "downloads": 200000,
+        "downloads": 3,
         "ratings": [
             {
                 "name": "1 star",
@@ -105,9 +105,9 @@
         "id": 4,
         "description": "Language Master is an innovative app that provides an immersive language-learning experience. With interactive lessons, real-time pronunciation feedback, and cultural insights, it makes learning a new language engaging and effective. Whether you want to learn for travel, work, or personal growth, Language Master adapts to your pace.",
         "size": 55,
-        "reviews": 2500,
+        "reviews": 14,
         "ratingAvg": 4.3,
-        "downloads": 85000,
+        "downloads": 4,
         "ratings": [
             {
                 "name": "1 star",
@@ -138,9 +138,9 @@
         "id": 5,
         "description": "Budget Buddy is your personal finance assistant that simplifies expense tracking and savings planning. It allows you to set budgets, monitor spending categories, and receive personalized tips to improve your financial health. With an intuitive interface and smart analytics, Budget Buddy empowers you to take control of your money.",
         "size": 40,
-        "reviews": 1800,
+        "reviews": 15,
         "ratingAvg": 4.6,
-        "downloads": 95000,
+        "downloads": 5,
         "ratings": [
             {
                 "name": "1 star",
@@ -171,9 +171,9 @@
         "id": 6,
         "description": "Mindful Meditation is a holistic meditation app offering guided sessions to improve mental clarity, reduce stress, and enhance emotional well-being. It features a variety of meditation styles, ambient sounds, and mindfulness exercises to help you develop a calm and focused mind in your daily life.",
         "size": 35,
-        "reviews": 1400,
+        "reviews": 16,
         "ratingAvg": 4.8,
-        "downloads": 70000,
+        "downloads": 6,
         "ratings": [
             {
                 "name": "1 star",
@@ -204,9 +204,9 @@
         "id": 7,
         "description": "Travel Explorer is the ultimate travel companion, offering detailed guides, personalized recommendations, and offline maps to help you explore new destinations with ease. From hidden gems to popular attractions, it helps you plan trips, navigate unfamiliar locations, and make unforgettable memories.",
         "size": 90,
-        "reviews": 3000,
+        "reviews": 17,
         "ratingAvg": 4.4,
-        "downloads": 150000,
+        "downloads": 7,
         "ratings": [
             {
                 "name": "1 star",
@@ -237,9 +237,9 @@
         "id": 8,
         "description": "Recipe Hub is a culinary app that provides thousands of recipes from around the world, along with step-by-step cooking instructions, nutritional information, and video guides. Whether you’re a beginner or an experienced chef, Recipe Hub offers endless inspiration to explore new flavors and master your cooking skills.",
         "size": 50,
-        "reviews": 2200,
+        "reviews": 18,
         "ratingAvg": 4.5,
-        "downloads": 110000,
+        "downloads": 8,
         "ratings": [
             {
                 "name": "1 star",
@@ -270,9 +270,9 @@
         "id": 9,
         "description": "Daily Planner Pro is an all-in-one productivity tool designed to help you organize your day efficiently. Featuring task scheduling, reminders, goal tracking, and daily summaries, it enables users to stay focused and manage their time effectively. Ideal for professionals, students, and busy individuals seeking productivity mastery.",
         "size": 48,
-        "reviews": 1700,
+        "reviews": 19,
         "ratingAvg": 4.6,
-        "downloads": 87000,
+        "downloads": 9,
         "ratings": [
             {
                 "name": "1 star",
@@ -303,9 +303,9 @@
         "id": 10,
         "description": "Workout Warrior is a fitness application that offers tailored workout routines, video instructions, and progress tracking for all levels of fitness enthusiasts. With a community feature, motivational challenges, and detailed analytics, it helps users stay committed to their fitness journey and achieve their health goals.",
         "size": 65,
-        "reviews": 2500,
+        "reviews": 20,
         "ratingAvg": 4.4,
-        "downloads": 135000,
+        "downloads": 10,
         "ratings": [
             {
                 "name": "1 star",
@@ -336,9 +336,9 @@
         "id": 11,
         "description": "Eco Living Guide is an environmental lifestyle app that helps users adopt sustainable living practices. It offers tips, eco-friendly product suggestions, waste reduction strategies, and energy-saving techniques to encourage conscious living. A perfect guide for eco-conscious individuals seeking to make a positive impact on the planet.",
         "size": 38,
-        "reviews": 1200,
+        "reviews": 21,
         "ratingAvg": 4.7,
-        "downloads": 58000,
+        "downloads": 11,
         "ratings": [
             {
                 "name": "1 star",
@@ -369,9 +369,9 @@
         "id": 12,
         "description": "Mind Map Creator is a powerful brainstorming and visualization tool that allows users to design intuitive mind maps to organize ideas, projects, and plans. With customizable templates, collaborative features, and export options, it makes complex idea management simple and visually appealing.",
         "size": 55,
-        "reviews": 1900,
+        "reviews": 22,
         "ratingAvg": 4.5,
-        "downloads": 92000,
+        "downloads": 12,
         "ratings": [
             {
                 "name": "1 star",
@@ -402,9 +402,9 @@
         "id": 13,
         "description": "Pet Care Companion is an all-inclusive pet management app designed for pet owners to track health, nutrition, appointments, and daily activities. It includes reminders for vaccinations, vet visits, and feeding schedules, ensuring your furry friends get the best care possible.",
         "size": 42,
-        "reviews": 1400,
+        "reviews": 23,
         "ratingAvg": 4.6,
-        "downloads": 64000,
+        "downloads": 13,
         "ratings": [
             {
                 "name": "1 star",
@@ -435,9 +435,9 @@
         "id": 14,
         "description": "Art Studio Pro is an advanced art creation platform that offers tools for digital painting, sketching, and design. With customizable brushes, layered editing, and AI-powered suggestions, it’s perfect for artists of all levels to bring their creative visions to life in a professional setting.",
         "size": 75,
-        "reviews": 2100,
+        "reviews": 24,
         "ratingAvg": 4.8,
-        "downloads": 105000,
+        "downloads": 14,
         "ratings": [
             {
                 "name": "1 star",
@@ -468,9 +468,9 @@
         "id": 15,
         "description": "Language Exchange Hub connects language learners with native speakers around the world for real-time practice and cultural exchange. Featuring voice chat, text messaging, and interactive exercises, it provides an authentic and engaging way to master new languages while building meaningful connections.",
         "size": 60,
-        "reviews": 1800,
+        "reviews": 25,
         "ratingAvg": 4.5,
-        "downloads": 97000,
+        "downloads": 15,
         "ratings": [
             {
                 "name": "1 star",
@@ -501,9 +501,9 @@
         "id": 16,
         "description": "Virtual Study Room is an online learning environment where students can join virtual study groups, attend live classes, and collaborate on projects. With integrated study tools, note sharing, and productivity timers, it transforms the way students learn together, whether they’re at home or on the go.",
         "size": 50,
-        "reviews": 1600,
+        "reviews": 26,
         "ratingAvg": 4.4,
-        "downloads": 72000,
+        "downloads": 16,
         "ratings": [
             {
                 "name": "1 star",

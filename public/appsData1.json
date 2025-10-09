@@ -1,7 +1,7 @@
 [
     {
         "image": "https://i.ibb.co.com/Bkvp6GQ/demo-app-1.webp",
-        "title": "Smart Notes App",
+        "title": "Forest:Focus For Productivity",
         "companyName": "NoteMasters Inc.",
         "id": 1,
         "description": "Smart Notes is a cutting-edge application designed to streamline your note-taking process. With advanced organizational tools, customizable tags, and powerful search functionality, it helps you capture ideas, track tasks, and organize your thoughts efficiently. Perfect for students, professionals, and creatives.",
@@ -34,7 +34,7 @@
     },
     {
         "image": "https://i.ibb.co.com/YB4bLJxp/demo-app-2.webp",
-        "title": "FitLife Tracker",
+        "title": "SmPlan:ToDo List With Reminder",
         "companyName": "HealthHub Ltd.",
         "id": 2,
         "description": "FitLife Tracker is a comprehensive health and fitness app that allows you to monitor your workouts, track calorie intake, and analyze your progress over time. It offers personalized workout plans, nutrition suggestions, and progress charts to keep you motivated and help you achieve your fitness goals effectively.",
@@ -67,7 +67,7 @@
     },
     {
         "image": "https://i.ibb.co.com/93qdsJ13/demo-app-3.webp",
-        "title": "Photo Magic",
+        "title": "FLIP-Focus Timer For Study",
         "companyName": "SnapTech",
         "id": 3,
         "description": "Photo Magic is a powerful photo editing application with intuitive tools and creative effects designed for both beginners and professionals. From basic adjustments to advanced filters, overlays, and AI-driven enhancements, Photo Magic empowers users to transform ordinary pictures into stunning works of art.",
@@ -100,7 +100,7 @@
     },
     {
         "image": "https://i.ibb.co.com/5hWPcHDb/demo-app-4.webp",
-        "title": "Language Master",
+        "title": "Pomocat-Cute Pomodoro Timer",
         "companyName": "LinguaTech",
         "id": 4,
         "description": "Language Master is an innovative app that provides an immersive language-learning experience. With interactive lessons, real-time pronunciation feedback, and cultural insights, it makes learning a new language engaging and effective. Whether you want to learn for travel, work, or personal growth, Language Master adapts to your pace.",
@@ -133,7 +133,7 @@
     },
     {
         "image": "https://i.ibb.co.com/YF8W119X/demo-app-5.webp",
-        "title": "Budget Buddy",
+        "title": "Time Planner:Schedule & Tasks",
         "companyName": "FinTrack Solutions",
         "id": 5,
         "description": "Budget Buddy is your personal finance assistant that simplifies expense tracking and savings planning. It allows you to set budgets, monitor spending categories, and receive personalized tips to improve your financial health. With an intuitive interface and smart analytics, Budget Buddy empowers you to take control of your money.",
@@ -166,7 +166,7 @@
     },
     {
         "image": "https://i.ibb.co.com/LXNX9ghD/demo-app-6.webp",
-        "title": "Mindful Meditation",
+        "title": "Morning Habits-Daily Routine",
         "companyName": "ZenLife",
         "id": 6,
         "description": "Mindful Meditation is a holistic meditation app offering guided sessions to improve mental clarity, reduce stress, and enhance emotional well-being. It features a variety of meditation styles, ambient sounds, and mindfulness exercises to help you develop a calm and focused mind in your daily life.",
@@ -198,8 +198,8 @@
         ]
     },
     {
-        "image": "https://example.com/image7.jpg",
-        "title": "Travel Explorer",
+        "image": "https://i.ibb.co.com/khHN7Pk/9780143454212.jpg",
+        "title": "Focus Plant:Pomodoro Forest",
         "companyName": "Wanderlust Co.",
         "id": 7,
         "description": "Travel Explorer is the ultimate travel companion, offering detailed guides, personalized recommendations, and offline maps to help you explore new destinations with ease. From hidden gems to popular attractions, it helps you plan trips, navigate unfamiliar locations, and make unforgettable memories.",
@@ -231,8 +231,8 @@
         ]
     },
     {
-        "image": "https://example.com/image8.jpg",
-        "title": "Recipe Hub",
+        "image": "https://i.ibb.co.com/0cv102J/To-Kill-a-Mockingbird.webp",
+        "title": "Alarmy-Alarm Clock & Sleep",
         "companyName": "Foodies Inc.",
         "id": 8,
         "description": "Recipe Hub is a culinary app that provides thousands of recipes from around the world, along with step-by-step cooking instructions, nutritional information, and video guides. Whether you’re a beginner or an experienced chef, Recipe Hub offers endless inspiration to explore new flavors and master your cooking skills.",

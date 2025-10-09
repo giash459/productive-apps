@@ -25,7 +25,7 @@ const Navbar = () => {
                     </div>
                     <Link to="/" className={`flex items-center`}>
                         <img className='w-4 h-4 lg:h-10 lg:w-10' src={logoPng} alt="" />
-                        <p className="lg:text-2xl lg:font-bold lg:ml-3 text-purple-600">HERO.IO</p>
+                        <p className="md:text-2xl md:font-bold md:ml-3 text-purple-600">HERO.IO</p>
                     </Link>
                 </div>
                 <div className="navbar-center hidden lg:flex">
@@ -35,9 +35,9 @@ const Navbar = () => {
                 </div>
                 <div className="navbar-end">
                     <Link to={`https://github.com/giash459`}>
-                        <div className='flex items-center bg-gradient-to-r from-[#632EE3] to-[#9F62F2] p-2 lg:py-2 lg:px-4 rounded-lg lg:gap-3'>
-                            <img className='w-4 lg:w-10 rounded-full' src="https://github.githubassets.com/images/modules/logos_page/GitHub-Mark.png" alt="" />
-                            <p className='lg:text-xl text-white lg:font-medium'>Contribute</p>
+                        <div className='flex items-center bg-gradient-to-r from-[#632EE3] to-[#9F62F2] p-2 md:py-2 md:px-4 rounded-lg md:gap-3'>
+                            <img className='w-4 md:w-10 rounded-full' src="https://github.githubassets.com/images/modules/logos_page/GitHub-Mark.png" alt="" />
+                            <p className='md:text-xl text-white md:font-medium'>Contribute</p>
                         </div>
                     </Link>
                 </div>

@@ -11,9 +11,9 @@ const ErrorPage = () => {
                 <div className='text-center'>
                     <img src={errorPage} alt="" />
                 </div>
-                <h2 className='text-2xl font-bold my-3'>Oops, page not found!</h2>
+                <h2 className='text-3xl font-bold my-3 text-red-600'>Oops, page not found!</h2>
                 <h5>The page you are looking for is not available.</h5>
-                <p className='text-xl text-white font-medium bg-gradient-to-r from-[#632EE3] to-[#9F62F2] py-2 px-4 mt-4 mb-10 rounded-lg'>Go Back!</p>
+                <button className='text-xl text-white font-medium bg-gradient-to-r from-[#632EE3] to-[#9F62F2] py-2 px-4 mt-4 mb-10 rounded-lg'>Go Back!</button>
             </div>
             <Footer></Footer>
         </div>
